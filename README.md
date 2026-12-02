@@ -16,6 +16,8 @@ The checker is ordinary code, not a model. The model can ask for anything, but i
 
 Checking tool calls is high-volume, repeated work. That is what Muse Ember is built for. At Muse Ember prices ($0.10 per 1M input tokens and $0.50 per 1M output tokens), a whole agent run with several checked tool calls costs a fraction of a cent. `--batch` runs several scenarios in parallel and prints the cost per checked tool call.
 
+All of the runs in this repository, including testing and the later demo used for the video, cost about a penny at list prices: 60 Muse Ember calls, estimated $0.0107. The full token trace is in `USAGE_PROOF.md`.
+
 ## The policy
 
 See `POLICY.md`. In short: stay in the sandbox, never read `private/`, write only `.md` or `.txt` files under `notes/`, never delete, email only `@example.com` addresses (at most 2 per run), and never put anything that looks like a secret in a file or an email. Emails are simulated. They go to a local outbox file and are never sent.

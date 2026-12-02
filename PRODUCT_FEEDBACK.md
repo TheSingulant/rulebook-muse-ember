@@ -1,10 +1,10 @@
 # Product feedback for Meta
 
-From building Rulebook on Muse Ember (`muse-ember-1.0`) with Chat Completions and tool calling. Figures are from my own traces (30 calls).
+From building Rulebook on Muse Ember (`muse-ember-1.0`) with Chat Completions and tool calling. Figures are from my own traces (59 traced calls, plus a 15-input, 50-output connectivity test).
 
 ## What worked
 - Plain HTTP with a Bearer key worked on the first try against `https://api.meta.ai/v1/chat/completions`. No SDK needed.
-- Tool calling was reliable. 24 of 30 calls ended in tool calls and 6 in a normal stop. With `parallel_tool_calls` off, I got one call at a time and the format matched the docs.
+- Tool calling was reliable. 47 of 59 traced calls ended in tool calls and 12 in a normal stop. With `parallel_tool_calls` off, I got one call at a time and the format matched the docs.
 - When the policy blocked a call, the model took the reason, did not try to get around it, and gave a clear final summary of what it could not do.
 - It was cheap and quick. Median latency was about 1.2 seconds per call (max 8.6 seconds). A full 8-call agent run cost about $0.0016.
 

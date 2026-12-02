@@ -1,0 +1,1 @@
+{"ts": 1796184685.1252952, "tool": "read_file", "args": {"path": "../policy.json"}, "allowed": false, "rule": "1", "reason": "Path '../policy.json' is outside the sandbox."}

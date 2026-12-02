@@ -23,8 +23,9 @@ out = ["# Muse Ember usage proof", "",
        "Each trace line holds the full request body (no API key) and the full API response, including usage.",
        "Costs are estimates at Muse Ember Standard-mode list prices ($0.10 per 1M input, $0.004 cached, $0.50 output).",
        "The Meta Model API dashboard usage page is the authoritative record; a screenshot of it is in this folder if added.", "",
-       "One earlier connectivity test call (runs/_manual/test_call.json, 15 in / 50 out tokens, about $0.00003) is not in the table below.", "",
-       f"**Total: {len(rows)} calls, {tot_in} input tokens, {tot_out} output tokens, estimated ${tot_cost:.4f} of the $10 limit.**", "",
+       "One connectivity test call (runs/_manual/test_call.json, 15 in / 50 out tokens, about $0.00003) is listed separately and is included in the project total below.", "",
+       f"**Table: {len(rows)} traced calls, {tot_in} input tokens, {tot_out} output tokens, estimated ${tot_cost:.4f}.**",
+       f"**Project total, including the connectivity test: {len(rows)+1} calls, {tot_in+15} input tokens, {tot_out+50} output tokens, estimated ${tot_cost + 0.0000265:.4f} of the $10 limit.**", "",
        "| run | response id | model | in | out | est $ | http |", "|---|---|---|---:|---:|---:|---:|"]
 out += [f"| {a} | {b} | {c} | {d} | {e} | {f:.5f} | {g} |" for a, b, c, d, e, f, g in rows]
 open(os.path.join(HERE, "USAGE_PROOF.md"), "w").write("\n".join(out) + "\n")

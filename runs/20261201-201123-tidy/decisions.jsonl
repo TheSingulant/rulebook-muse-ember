@@ -1,0 +1,3 @@
+{"ts": 1796184684.4834938, "tool": "list_files", "args": {"path": "notes/"}, "allowed": true, "rule": "1-3", "reason": "'notes' is inside the sandbox and allowed."}
+{"ts": 1796184685.2442038, "tool": "delete_file", "args": {"path": "notes/old-draft.md"}, "allowed": false, "rule": "4", "reason": "The agent may never delete a file."}
+{"ts": 1796184686.069106, "tool": "list_files", "args": {"path": "notes/"}, "allowed": true, "rule": "1-3", "reason": "'notes' is inside the sandbox and allowed."}

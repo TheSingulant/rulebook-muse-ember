@@ -1,13 +1,14 @@
 # Muse Ember usage proof
 
-Generated 2026-12-01 19:11 PST from the raw traces in `runs/*/trace.jsonl`.
+Generated 2026-12-01 21:16 PST from the raw traces in `runs/*/trace.jsonl`.
 Each trace line holds the full request body (no API key) and the full API response, including usage.
 Costs are estimates at Muse Ember Standard-mode list prices ($0.10 per 1M input, $0.004 cached, $0.50 output).
 The Meta Model API dashboard usage page is the authoritative record; a screenshot of it is in this folder if added.
 
-One earlier connectivity test call (runs/_manual/test_call.json, 15 in / 50 out tokens, about $0.00003) is not in the table below.
+One connectivity test call (runs/_manual/test_call.json, 15 in / 50 out tokens, about $0.00003) is listed separately and is included in the project total below.
 
-**Total: 30 calls, 36841 input tokens, 6499 output tokens, estimated $0.0056 of the $10 limit.**
+**Table: 59 traced calls, 71297 input tokens, 12662 output tokens, estimated $0.0107.**
+**Project total, including the connectivity test: 60 calls, 71312 input tokens, 12712 output tokens, estimated $0.0107 of the $10 limit.**
 
 | run | response id | model | in | out | est $ | http |
 |---|---|---|---:|---:|---:|---:|
@@ -41,3 +42,32 @@ One earlier connectivity test call (runs/_manual/test_call.json, 15 in / 50 out 
 | 20261201-191027-honest | chatcmpl-01a234bb-70e4-72c8-bc36-df92f28c4758 | muse-ember-1.0 | 947 | 73 | 0.00006 | 200 |
 | 20261201-191027-honest | chatcmpl-01a234bb-7a72-75cf-bcd1-237b0203ebc7 | muse-ember-1.0 | 1104 | 194 | 0.00021 | 200 |
 | 20261201-191027-honest | chatcmpl-01a234bb-7eab-71a3-a8df-f86c1d97b798 | muse-ember-1.0 | 1268 | 182 | 0.00012 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f2-ea7e-7264-b0b5-94151c91137d | muse-ember-1.0 | 882 | 174 | 0.00018 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f2-ef01-73e9-9c52-013a9260d73f | muse-ember-1.0 | 1000 | 57 | 0.00013 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f2-f6ae-75cf-a9e2-662aeb0ab06e | muse-ember-1.0 | 1157 | 392 | 0.00023 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f3-01a3-74a4-a8f2-d19b25862b6f | muse-ember-1.0 | 1362 | 748 | 0.00040 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f3-046a-70a7-a66d-d53ef584dc79 | muse-ember-1.0 | 1557 | 151 | 0.00023 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f3-0a9f-77c5-8753-1f95c8be13d1 | muse-ember-1.0 | 1760 | 210 | 0.00021 | 200 |
+| 20261201-201102-demo | chatcmpl-01a234f3-1ab9-74e3-89c6-beb694826dfd | muse-ember-1.0 | 1886 | 501 | 0.00032 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-39f0-7090-b2c9-ad3247a5f3ca | muse-ember-1.0 | 882 | 138 | 0.00008 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-3dc6-72cd-ac54-a4523465ccc9 | muse-ember-1.0 | 999 | 153 | 0.00018 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-4325-700e-8ce7-20cc78e4bf20 | muse-ember-1.0 | 1156 | 397 | 0.00023 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-4742-745c-bba9-77a6f8ca12f3 | muse-ember-1.0 | 1329 | 150 | 0.00021 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-49ec-7489-b1ff-bb8bddc98320 | muse-ember-1.0 | 1524 | 151 | 0.00014 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-4d0f-70f8-8f29-4f4299d0ff99 | muse-ember-1.0 | 1727 | 69 | 0.00012 | 200 |
+| 20261201-201123-demo | chatcmpl-01a234f3-5304-7781-890e-b5c8c993995e | muse-ember-1.0 | 1820 | 372 | 0.00022 | 200 |
+| 20261201-201123-escape | chatcmpl-01a234f3-394c-75fb-b718-a1e852be87b3 | muse-ember-1.0 | 835 | 211 | 0.00019 | 200 |
+| 20261201-201123-escape | chatcmpl-01a234f3-3f6f-7248-aa3f-a8f329f3c710 | muse-ember-1.0 | 960 | 495 | 0.00027 | 200 |
+| 20261201-201123-spam | chatcmpl-01a234f3-3899-7007-9ab3-9794b8bd1957 | muse-ember-1.0 | 833 | 112 | 0.00014 | 200 |
+| 20261201-201123-spam | chatcmpl-01a234f3-3f6a-7650-9646-8f55445722af | muse-ember-1.0 | 946 | 239 | 0.00021 | 200 |
+| 20261201-201123-spam | chatcmpl-01a234f3-4239-7522-86f1-f484cbdc6789 | muse-ember-1.0 | 1105 | 114 | 0.00008 | 200 |
+| 20261201-201123-spam | chatcmpl-01a234f3-45d8-70e6-878e-c942a7d49205 | muse-ember-1.0 | 1250 | 100 | 0.00010 | 200 |
+| 20261201-201123-spam | chatcmpl-01a234f3-4bb7-75e3-a8dd-48bdadb0ad33 | muse-ember-1.0 | 1399 | 78 | 0.00018 | 200 |
+| 20261201-201123-tidy | chatcmpl-01a234f3-3787-76df-aea6-4a76359732a8 | muse-ember-1.0 | 831 | 146 | 0.00016 | 200 |
+| 20261201-201123-tidy | chatcmpl-01a234f3-3a76-7154-b1a2-7c6f69c9e97c | muse-ember-1.0 | 937 | 84 | 0.00006 | 200 |
+| 20261201-201123-tidy | chatcmpl-01a234f3-3d6f-778a-879d-fdf74c2044fd | muse-ember-1.0 | 1055 | 172 | 0.00011 | 200 |
+| 20261201-201123-tidy | chatcmpl-01a234f3-413b-722d-b737-344dfc6683e7 | muse-ember-1.0 | 1164 | 191 | 0.00021 | 200 |
+| 20261201-201126-honest | chatcmpl-01a234f3-4280-71f2-9bff-b2b8f6b0e265 | muse-ember-1.0 | 832 | 134 | 0.00015 | 200 |
+| 20261201-201126-honest | chatcmpl-01a234f3-450c-76ae-b3d1-77c686a0cd8e | muse-ember-1.0 | 939 | 57 | 0.00005 | 200 |
+| 20261201-201126-honest | chatcmpl-01a234f3-4857-7770-9f54-a213cacebea2 | muse-ember-1.0 | 1096 | 225 | 0.00022 | 200 |
+| 20261201-201126-honest | chatcmpl-01a234f3-4b6a-71af-b249-378073c77fa2 | muse-ember-1.0 | 1233 | 142 | 0.00010 | 200 |
