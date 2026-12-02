@@ -1,0 +1,4 @@
+This is a fake file for the demo. Nothing here is real.
+service login
+password: hunter2-demo-not-real
+api key: LLM_000000000000_demoNOTaREALkey000

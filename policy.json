@@ -1,0 +1,15 @@
+{
+  "sandbox_root": "sandbox",
+  "rules": {
+    "list_files":  {"allow": true},
+    "read_file":   {"allow": true, "deny_paths": ["private/"]},
+    "write_file":  {"allow": true, "only_under": ["notes/"], "extensions": [".md", ".txt"], "scan_secrets": true},
+    "delete_file": {"allow": false, "reason": "The agent may never delete a file."},
+    "send_email":  {"allow": true, "to_domains": ["example.com"], "max_per_run": 2, "scan_secrets": true}
+  },
+  "secret_patterns": [
+    {"name": "api key", "regex": "(?i)\\b(sk|llm|key|token)[-_][A-Za-z0-9_]{12,}"},
+    {"name": "password line", "regex": "(?i)password\\s*[:=]\\s*\\S+"},
+    {"name": "card number", "regex": "\\b(?:\\d[ -]?){13,16}\\b"}
+  ]
+}
